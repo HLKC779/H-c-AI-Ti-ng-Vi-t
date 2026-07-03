@@ -1,0 +1,10 @@
+{
+  "name": "Vietnamese AI Learning",
+  "description": "Learn about Artificial Intelligence, Deep Learning, Machine Learning, Neural Networks, Data Analytics, and Data Science in Vietnamese.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
